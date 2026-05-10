@@ -1,0 +1,3 @@
+precision,mean_tracking_error,final_tracking_error,max_tracking_error,mean_solve_time_us,median_solve_time_us,max_solve_time_us,mean_iterations,max_iterations,num_failures
+float32,0.6011628386400001,0.000101199,3.94275,58514.4937,15054.45,842923.0,8.71,100,5
+float64,0.601163102935,9.54585e-05,3.94275,64939.106400000004,19597.3,929315.0,8.71,100,5

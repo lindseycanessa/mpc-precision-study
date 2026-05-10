@@ -1,0 +1,3 @@
+precision,mean_tracking_error,final_tracking_error,max_tracking_error,mean_solve_time_us,median_solve_time_us,max_solve_time_us,mean_iterations,max_iterations,num_failures,mean_pri_state,max_pri_state,final_pri_state,mean_pri_input,max_pri_input,final_pri_input,mean_dua_state,max_dua_state,final_dua_state,mean_dua_input,max_dua_input,final_dua_input
+float32,0.6010499603,0.00537489,3.98999,15512.054849999999,3602.77,225813.0,8.82,100,5,0.0,0,0,0.0006606073800000001,0.0286487,0.0,0.0006394961170000001,0.0111926,0.000464316,0.0002591312821,0.0100577,4.76837e-06
+float64,0.6010359492,0.00534635,3.98998,13694.431579999999,3394.5,158051.0,8.82,100,5,0.0,0,0,0.00066062363,0.0286497,0.0,0.0006248301291999999,0.0111938,0.00045704,0.00025779037134,0.0100591,2.24025e-06
